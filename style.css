@@ -85,7 +85,7 @@ linear-gradient(#EFE5D1,#EFE5D1) left top var(--dh)/100% calc(100% - var(--dh)) 
 .datebar{display:flex;justify-content:center;align-items:center;gap:clamp(.4rem,2.8vw,1.2rem);margin:1.2rem 0 .4rem}
 .datebar .dw,.datebar .dm{font:600 clamp(.7rem,3vw,1.15rem) var(--sans);letter-spacing:.1em;color:#000;padding:.45em .1em;border-top:2px solid var(--foil);border-bottom:2px solid var(--foil)}
 .datebar .dnum{font-family:var(--script),cursive;font-size:clamp(2.6rem,10vw,3.6rem);line-height:1;color:var(--accent);white-space:nowrap}
-.datebar .dnum{padding-right:.2em}
+.datebar .dnum{padding-right:.4em}
 .datebar sup{font:600 .34em var(--sans);letter-spacing:.05em;position:relative;top:-.55em;margin-left:.3em;vertical-align:super}
 .yearline{font:600 clamp(.9rem,3.6vw,1.2rem) var(--sans);letter-spacing:.14em;margin:.4rem 0 1.2rem;color:#000}
 /* time in programme format */
