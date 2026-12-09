@@ -141,6 +141,10 @@ function setupCalendar(ev){
 function render(d){
   const ev = d.event, n = d.guests.length;
   $("family").textContent = d.family;
+  $("p1").textContent = ev.p1;
+  $("pp1").textContent = ev.pp1;
+  $("p2").textContent = ev.p2;
+  $("pp2").textContent = ev.pp2;
   $("evName").textContent = ev.name;
   renderDate(ev);
   renderProgramme(ev.time);
