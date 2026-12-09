@@ -76,6 +76,7 @@ linear-gradient(#EFE5D1,#EFE5D1) left top var(--dh)/100% calc(100% - var(--dh)) 
 .invite .orn{width:calc(var(--u)*520);max-width:100%;height:calc(var(--u)*36);margin:calc(var(--u)*34) auto;background:url(divider.svg) center/100% 100% no-repeat}
 .invite .bismillah{font:400 clamp(1.6rem,6vw,2.1rem)/1.6 "Amiri",serif;margin:0 0 .6rem;color:#000}
 .invite .caps{font:500 .82rem var(--sans);letter-spacing:.2em;text-transform:uppercase;margin:.4rem 0;color:#000}
+.invite .caps_red{font:500 .82rem var(--sans);letter-spacing:.2em;text-transform:uppercase;margin:.4rem 0;color:var(--accent)}
 .invite .script{font-size:clamp(2.4rem,10vw,3.4rem);line-height:1;margin:.2rem 0 .6rem;color:var(--accent)}
 .invite .small_script{font-family:var(--script),cursive;font-weight:400;font-size:clamp(1.4rem,5.5vw,1.9rem);line-height:1.2;margin:.2rem 0 .4rem;color:var(--accent)}
 .invite h1.script{font-size:clamp(2.1rem,8.5vw,2.8rem)}
