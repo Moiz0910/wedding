@@ -137,7 +137,18 @@ function setupCalendar(ev){
     "&location=" + encodeURIComponent(where) + "&body=" + encodeURIComponent(note);
   $("calBtn").onclick = () => { const o = $("calMenu").hidden; $("calMenu").hidden = !o; $("calBtn").setAttribute("aria-expanded", o); };
 }
-
+// ===== Card download (event 1 -> Wedding, event 2 -> Walima) =====
+const CARDS = {
+  "1": { file: "cards/Wedding_Ceremony.jpg", save: "Wedding-Ceremony.jpg" },
+  "2": { file: "cards/Walima.jpg",           save: "Walima-Ceremony.jpg" }
+};
+function setupCardDownload(ev){
+  const a = $("cardDl"); if (!a) return;
+  let card = CARDS[String(ev.eventId || "")];
+  if (!card) card = /walima/i.test(ev.name || "") ? CARDS["2"] : /wedding/i.test(ev.name || "") ? CARDS["1"] : null;
+  if (!card){ a.hidden = true; return; }
+  a.href = card.file; a.setAttribute("download", card.save); a.hidden = false;
+}
 function render(d){
   const ev = d.event, n = d.guests.length;
   $("family").textContent = d.family;
@@ -153,4 +164,5 @@ function render(d){
   $("guestHead").textContent = n === 1 ? "This invitation is for 1 guest" : `This invitation is for ${n} guests`;
   $("guestList").innerHTML = d.guests.map(g => `<li>${esc(g)}</li>`).join("");
   setupCalendar(ev);
+  setupCardDownload(ev);
 }
